@@ -1,6 +1,6 @@
-# AI Personalised Learning Assistant - Backend
+# AI PDF Summarizer & Flashcard Generator  - Backend
 
-A robust Node.js backend for an AI-powered personalized learning assistant, built with Express, MongoDB, JWT authentication, and Hugging Face AI integration.
+A robust Node.js backend for an AI PDF Summarizer & Flashcard Generator, built with Express, MongoDB, JWT authentication, and Hugging Face AI integration.
 
 ## 🚀 Features
 
